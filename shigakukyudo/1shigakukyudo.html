@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>12月13日（日）私学大会の注意事項｜甲南中学弓道場</title>
+  <style>
+    :root {
+      --primary: #1b4332;
+      --primary-light: #2d6a4f;
+      --accent-red: #c62828;
+      --accent-red-bg: #fff5f5;
+      --accent-red-border: #e53935;
+      --rain-color: #2b547e;
+      --rain-bg: #f0f5fa;
+      --sun-color: #b45309;
+      --sun-bg: #fffbeb;
+      --bg: #f7f6f2;
+      --card-bg: #ffffff;
+      --text: #222222;
+      --text-muted: #555555;
+      --border: #e2e0d8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ヘッダー */
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+      color: #ffffff;
+      padding: 2.5rem 1.25rem 2.25rem;
+      text-align: center;
+      border-bottom: 5px solid #b89b5e;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 0.25rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero h1 {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+      font-size: clamp(1.45rem, 4.5vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      line-height: 1.4;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-meta {
+      font-size: 0.95rem;
+      opacity: 0.92;
+    }
+
+    /* 目次ナビゲーション */
+    .toc {
+      max-width: 860px;
+      margin: 1.25rem auto 0;
+      padding: 0 1rem;
+    }
+
+    .toc-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      list-style: none;
+      justify-content: center;
+    }
+
+    .toc-list a {
+      display: inline-block;
+      background: var(--card-bg);
+      color: var(--primary);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      transition: background-color 0.15s, color 0.15s;
+    }
+
+    .toc-list a:hover {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* メインコンテナ */
+    main {
+      max-width: 860px;
+      margin: 1.5rem auto 3rem;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 1.5rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .section-title {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "MS PMincho", serif;
+      font-size: 1.35rem;
+      color: var(--primary);
+      padding-bottom: 0.6rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 2px solid var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .sub-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin: 1.5rem 0 0.75rem;
+      padding-left: 0.75rem;
+      border-left: 4px solid var(--primary);
+    }
+
+    .sub-title.rain {
+      color: var(--rain-color);
+      border-left-color: var(--rain-color);
+    }
+
+    .sub-title.sun {
+      color: var(--sun-color);
+      border-left-color: var(--sun-color);
+    }
+
+    p {
+      margin-bottom: 0.85rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* リスト */
+    .notice-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .notice-list li {
+      position: relative;
+      padding-left: 1.4rem;
+    }
+
+    .notice-list li::before {
+      content: "■";
+      color: var(--primary-light);
+      font-size: 0.7rem;
+      position: absolute;
+      left: 0;
+      top: 0.35rem;
+    }
+
+    /* 番号付きボックス */
+    .item-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .item-box {
+      padding: 1rem 1.15rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fcfcfa;
+    }
+
+    .item-box.rain-box {
+      background: var(--rain-bg);
+      border-color: #c9d9eb;
+    }
+
+    .item-box.sun-box {
+      background: var(--sun-bg);
+      border-color: #f3dfb0;
+    }
+
+    .item-num {
+      display: inline-block;
+      font-weight: 700;
+      margin-right: 0.35rem;
+      color: var(--primary);
+    }
+
+    .rain-box .item-num {
+      color: var(--rain-color);
+    }
+
+    /* 赤字・太字・大きく強調 */
+    .important-alert {
+      margin-top: 0.85rem;
+      padding: 1rem 1.2rem;
+      background-color: var(--accent-red-bg);
+      border: 2px solid var(--accent-red-border);
+      border-radius: 8px;
+      color: var(--accent-red);
+      font-weight: 700;
+      font-size: clamp(1.15rem, 3.5vw, 1.35rem);
+      line-height: 1.55;
+    }
+
+    .important-inline {
+      display: block;
+      margin-top: 0.5rem;
+      color: var(--accent-red);
+      font-weight: 700;
+      font-size: clamp(1.15rem, 3.5vw, 1.35rem);
+      line-height: 1.55;
+    }
+
+    /* 導入ボックス */
+    .lead-box {
+      background: #f2f6f4;
+      border-left: 4px solid var(--primary-light);
+      padding: 0.9rem 1.1rem;
+      border-radius: 0 8px 8px 0;
+      margin-bottom: 1.25rem;
+      font-weight: 600;
+    }
+
+    /* 写真ギャラリー */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+      margin-top: 1.1rem;
+    }
+
+    .photo-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      cursor: zoom-in;
+      background: #eaeaea;
+      transition: opacity 0.2s;
+    }
+
+    .photo-card img:hover {
+      opacity: 0.9;
+    }
+
+    .photo-caption {
+      padding: 0.75rem 0.9rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+
+    .photo-caption strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 0.2rem;
+    }
+
+    .photo-error {
+      padding: 2rem 1rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--accent-red);
+      background: #fafafa;
+    }
+
+    /* 拡大モーダル */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.85);
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      cursor: zoom-out;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal img {
+      max-width: 95%;
+      max-height: 90vh;
+      border-radius: 6px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .modal-close {
+      position: fixed;
+      top: 1rem;
+      right: 1.25rem;
+      color: #ffffff;
+      font-size: 2rem;
+      font-weight: bold;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    /* フッター */
+    footer {
+      text-align: center;
+      padding: 1.5rem 1rem 2.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .print-btn {
+      display: inline-block;
+      margin-bottom: 1rem;
+      padding: 0.55rem 1.3rem;
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .print-btn:hover {
+      background: var(--primary-light);
+    }
+
+    /* 印刷用スタイル */
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .toc, .print-btn, .modal {
+        display: none !important;
+      }
+      .card {
+        box-shadow: none;
+        border: 1px solid #cccccc;
+        break-inside: avoid;
+      }
+      .hero {
+        background: #1b4332 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .important-alert, .rain-box, .sun-box {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 1.35rem 1.1rem;
+      }
+      .section-title {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-badge">私立中学生弓道大会</div>
+    <h1>12月13日（日）私学大会の注意事項について</h1>
+    <p class="hero-meta">会場：甲南中学弓道場</p>
+  </header>
+
+  <nav class="toc" aria-label="ページ内目次">
+    <ul class="toc-list">
+      <li><a href="#teachers">顧問の先生方へ</a></li>
+      <li><a href="#players">選手の皆さんへ</a></li>
+      <li><a href="#rain">雨の日の対応</a></li>
+      <li><a href="#sunny">晴れの日の対応</a></li>
+      <li><a href="#others">その他注意事項</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- 顧問の先生方へ -->
+    <section id="teachers" class="card">
+      <h2 class="section-title">顧問の先生方へ</h2>
+      <ul class="notice-list">
+        <li>顧問の先生の昼食は、事前に連絡した通り各自でご用意ください。</li>
+        <li>生徒の貴重品管理をお願いします。一時的に甲南で管理することも可能です。</li>
+      </ul>
+      <div class="important-alert">
+        車で来られる先生は12月10日までにご連絡ください
+      </div>
+    </section>
+
+    <!-- 選手の皆さんへ -->
+    <section id="players" class="card">
+      <h2 class="section-title">選手の皆さんへ</h2>
+      <div class="lead-box">
+        甲南の道場はとても狭い道場ですので、いくつか注意事項があります。
+      </div>
+
+      <h3 class="sub-title">試合進行について</h3>
+      <div class="item-box">
+        <p><strong>入退場は省略します。いきなり本座で待機します。</strong></p>
+      </div>
+
+      <!-- 雨の日の対応 -->
+      <h3 id="rain" class="sub-title rain">雨の日の対応について</h3>
+      <div class="item-list">
+        <div class="item-box rain-box">
+          <p>
+            <span class="item-num">①</span>甲南の弓道場は、雨の日控え場所も屋根もなく、対策が難しい道場です。
+            <span class="important-inline">雨の日は巻き藁できません。雨の日はゴム弓を持っておく方が無難です。</span>
+          </p>
+        </div>
+        <div class="item-box rain-box">
+          <p>
+            <span class="item-num">②</span>雨の日はテントをしても弓が濡れますので、弓は<strong>道場内の壁</strong>もしくは<strong>道場内の弓立</strong>に立てかけます。矢箱は<strong>近くの倉庫内</strong>に置きます。
+          </p>
+        </div>
+        <div class="item-box rain-box">
+          <p>
+            <span class="item-num">③</span>召集の時、倉庫にある矢を取り、傘をさして矢を持って並び、道場内にある弓を取って本座に並びます。
+          </p>
+        </div>
+      </div>
+
+      <!-- 晴れの日の対応 -->
+      <h3 id="sunny" class="sub-title sun">晴れの日の対応について</h3>
+      <div class="item-box sun-box">
+        <p>逆に晴れの日は、外に置いている巻き藁で練習ができます（6年前の写真1を参照）。</p>
+        <p>矢箱や弓立は外に置いておきますが、弓立の数も限られていますので、壁に立てかけることになります（写真2を参照）。</p>
+      </div>
+
+      <div class="photo-grid">
+        <figure class="photo-card">
+          <img
+            src="1sotonimakiwara.jpg"
+            alt="晴れの日の外に置いた巻き藁での練習の様子"
+            onclick="openModal(this)"
+            onerror="handleImgError(this, '1sotonimakiwara.jpg')"
+          >
+          <figcaption class="photo-caption">
+            <strong>写真1：外の巻き藁（6年前の様子）</strong>
+            タップ（クリック）すると拡大表示されます
+          </figcaption>
+        </figure>
+
+        <figure class="photo-card">
+          <img
+            src="2syumihakabe.jpg"
+            alt="壁に立てかけた弓の様子"
+            onclick="openModal(this)"
+            onerror="handleImgError(this, '2syumihakabe.jpg')"
+          >
+          <figcaption class="photo-caption">
+            <strong>写真2：壁への弓の立てかけ</strong>
+            タップ（クリック）すると拡大表示されます
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- その他注意事項 -->
+    <section id="others" class="card">
+      <h2 class="section-title">その他注意事項</h2>
+      <div class="item-list">
+        <div class="item-box">
+          <p><span class="item-num">①</span>甲南の弓道場は座るところがありません。</p>
+        </div>
+        <div class="item-box">
+          <p><span class="item-num">②</span>控え室は急坂の遠く離れた校舎にあります（特に雨の日は移動が大変です）。<br>
+          男子トイレは近くにありますが、<strong>女子トイレは急坂を登った校舎まで行かないとありません</strong>。</p>
+        </div>
+        <div class="item-box">
+          <p><span class="item-num">③</span>昼食のゴミは各自で持って帰ってください。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <button type="button" class="print-btn" onclick="window.print()">このページを印刷する</button>
+    <p>私立中学生弓道大会（会場：甲南中学弓道場）</p>
+  </footer>
+
+  <!-- 画像拡大モーダル -->
+  <div id="imgModal" class="modal" onclick="closeModal()">
+    <span class="modal-close" aria-label="閉じる">&times;</span>
+    <img id="modalImg" src="" alt="拡大画像">
+  </div>
+
+  <script>
+    function openModal(imgEl) {
+      var modal = document.getElementById("imgModal");
+      var modalImg = document.getElementById("modalImg");
+      modalImg.src = imgEl.src;
+      modalImg.alt = imgEl.alt;
+      modal.classList.add("open");
+    }
+
+    function closeModal() {
+      document.getElementById("imgModal").classList.remove("open");
+    }
+
+    function handleImgError(imgEl, fileName) {
+      var div = document.createElement("div");
+      div.className = "photo-error";
+      div.textContent = "画像（" + fileName + "）が見つかりません。HTMLファイルと同じフォルダに同じファイル名でアップロードしてください。";
+      imgEl.parentNode.replaceChild(div, imgEl);
+    }
+  </script>
+</body>
+</html>

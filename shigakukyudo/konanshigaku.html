@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12月13日（日）私立中学生弓道大会 注意事項｜甲南中学弓道場</title>
+  <style>
+    /* ==========================================================================
+       カラー・タイポグラフィ変数定義（和モダン・常磐色ベース）
+       ========================================================================== */
+    :root {
+      --color-primary: #1e463a;        /* 常磐色（深緑） */
+      --color-primary-dark: #143027;
+      --color-primary-light: #e9f0ed;
+      --color-bg: #f7f6f2;             /* 和紙調オフホワイト */
+      --color-surface: #ffffff;
+      --color-text: #2c2c2c;
+      --color-text-muted: #5a5a5a;
+      --color-border: #e0ddd5;
+
+      /* 強調（赤） */
+      --color-alert: #c62828;
+      --color-alert-bg: #fff5f5;
+      --color-alert-border: #ef9a9a;
+
+      /* 雨の日（スレートブルー系） */
+      --color-rain: #335c7d;
+      --color-rain-bg: #f2f6fa;
+      --color-rain-border: #c5d6e6;
+
+      /* 晴れの日（アンバー・若草系） */
+      --color-sun: #b46914;
+      --color-sun-accent: #4c7c44;
+      --color-sun-bg: #fdfaf2;
+      --color-sun-border: #eadbc0;
+
+      /* システムフォント（オフライン完全対応） */
+      --font-serif: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "BIZ UDPMincho", "MS PMincho", serif;
+      --font-sans: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "BIZ UDPGothic", "Meiryo", sans-serif;
+
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 4px 16px rgba(30, 70, 58, 0.06);
+      --shadow-hover: 0 8px 24px rgba(30, 70, 58, 0.12);
+    }
+
+    /* ==========================================================================
+       ベースリセット & 共通スタイル
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      /* 繊細な和紙風の背景パターン（CSSグラデーションのみ・オフライン完結） */
+      background-image:
+        radial-gradient(rgba(30, 70, 58, 0.03) 1px, transparent 1px),
+        radial-gradient(rgba(30, 70, 58, 0.02) 1px, transparent 1px);
+      background-size: 24px 24px;
+      background-position: 0 0, 12px 12px;
+      line-height: 1.8;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      margin-top: 0;
+      line-height: 1.4;
+      font-weight: 700;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       トップユーティリティバー（印刷ボタン）
+       ========================================================================== */
+    .top-bar {
+      background-color: var(--color-primary-dark);
+      color: #ffffff;
+      padding: 0.5rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .top-bar-note {
+      opacity: 0.85;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background-color: #ffffff;
+      color: var(--color-primary-dark);
+      border: none;
+      border-radius: 9999px;
+      padding: 0.45rem 1.1rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s, transform 0.15s;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    }
+
+    .btn-print:hover {
+      background-color: var(--color-primary-light);
+      transform: translateY(-1px);
+    }
+
+    .btn-print:active {
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       ヘッダー & クイックナビゲーション
+       ========================================================================== */
+    .hero-header {
+      background: linear-gradient(135deg, var(--color-primary) 0%, #275849 100%);
+      color: #ffffff;
+      padding: 2.75rem 1.25rem 2.25rem;
+      text-align: center;
+      position: relative;
+      border-bottom: 4px solid #c5a869; /* 金茶のアクセントライン */
+    }
+
+    .hero-inner {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    .date-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background-color: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      padding: 0.35rem 1.1rem;
+      border-radius: 9999px;
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+    }
+
+    .hero-title {
+      font-size: clamp(1.6rem, 4.5vw, 2.4rem);
+      letter-spacing: 0.06em;
+      margin-bottom: 0.6rem;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2.5vw, 1.15rem);
+      opacity: 0.92;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      margin-bottom: 0;
+    }
+
+    /* クイックナビゲーション */
+    .quick-nav-wrapper {
+      background-color: var(--color-surface);
+      border-bottom: 1px solid var(--color-border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .quick-nav {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0.75rem 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .quick-nav a {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      text-decoration: none;
+      color: var(--color-primary);
+      background-color: var(--color-primary-light);
+      padding: 0.45rem 0.95rem;
+      border-radius: 9999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: background-color 0.2s, color 0.2s, transform 0.15s;
+    }
+
+    .quick-nav a:hover {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       メインコンテナ & セクションカード
+       ========================================================================== */
+    .container {
+      max-width: 880px;
+      margin: 2rem auto 3.5rem;
+      padding: 0 1.25rem;
+    }
+
+    .card {
+      background-color: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.75rem;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      border-bottom: 2px solid var(--color-primary-light);
+      padding-bottom: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background-color: var(--color-primary);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .section-title {
+      font-size: 1.35rem;
+      color: var(--color-primary);
+      margin: 0;
+    }
+
+    /* ==========================================================================
+       強調アラートボックス（赤字・太字・特大指定箇所）
+       ========================================================================== */
+    .alert-box {
+      background-color: var(--color-alert-bg);
+      border: 1px solid var(--color-alert-border);
+      border-left: 6px solid var(--color-alert);
+      border-radius: var(--radius-sm);
+      padding: 1.15rem 1.35rem;
+      margin: 1rem 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .alert-box-icon {
+      color: var(--color-alert);
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .alert-text-xl {
+      color: var(--color-alert);
+      font-weight: 900;
+      font-size: clamp(1.15rem, 2.8vw, 1.4rem);
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .alert-text-lg {
+      color: var(--color-alert);
+      font-weight: 800;
+      font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+      line-height: 1.55;
+      margin: 0;
+    }
+
+    .alert-badge {
+      display: inline-block;
+      background-color: var(--color-alert);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.15rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.35rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* ==========================================================================
+       リストデザイン
+       ========================================================================== */
+    .info-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .info-list li {
+      position: relative;
+      padding-left: 1.6rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .info-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-list li::before {
+      content: "";
+      position: absolute;
+      left: 0.35rem;
+      top: 0.65rem;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+    }
+
+    /* 番号付きアイテム（①②③） */
+    .numbered-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .numbered-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-color: var(--color-primary);
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .numbered-content {
+      flex: 1;
+    }
+
+    /* ==========================================================================
+       選手の皆さんへ（導入バナー）
+       ========================================================================== */
+    .players-banner {
+      background: linear-gradient(to right, var(--color-primary-light), #ffffff);
+      border: 1px solid #c9dbd4;
+      border-left: 5px solid var(--color-primary);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1.75rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .players-banner-icon {
+      color: var(--color-primary);
+      flex-shrink: 0;
+    }
+
+    .players-banner h2 {
+      font-size: 1.2rem;
+      color: var(--color-primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .players-banner p {
+      margin: 0;
+      font-weight: 500;
+    }
+
+    /* ==========================================================================
+       雨の日の対応（スレートブルー系テーマ）
+       ========================================================================== */
+    .card-rain {
+      border-color: var(--color-rain-border);
+      background-color: #ffffff;
+    }
+
+    .card-rain .section-header {
+      border-bottom-color: var(--color-rain-bg);
+    }
+
+    .card-rain .section-icon,
+    .card-rain .num-badge {
+      background-color: var(--color-rain);
+    }
+
+    .card-rain .section-title {
+      color: var(--color-rain);
+    }
+
+    /* 3ステップ図解風レイアウト */
+    .step-flow {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1rem;
+      padding: 1.15rem;
+      background-color: var(--color-rain-bg);
+      border: 1px solid var(--color-rain-border);
+      border-radius: var(--radius-sm);
+    }
+
+    .step-card {
+      background-color: #ffffff;
+      border: 1px solid var(--color-rain-border);
+      border-radius: var(--radius-sm);
+      padding: 1rem 0.85rem;
+      text-align: center;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+
+    .step-card:not(:last-child)::after {
+      content: "▶";
+      position: absolute;
+      right: -0.82rem;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--color-rain);
+      font-size: 0.85rem;
+      z-index: 2;
+    }
+
+    .step-label {
+      display: inline-block;
+      background-color: var(--color-rain);
+      color: #ffffff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.15rem 0.6rem;
+      border-radius: 9999px;
+      margin-bottom: 0.5rem;
+      letter-spacing: 0.05em;
+    }
+
+    .step-icon {
+      color: var(--color-rain);
+      margin-bottom: 0.4rem;
+    }
+
+    .step-text {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-text);
+      line-height: 1.45;
+      margin: 0;
+    }
+
+    /* ==========================================================================
+       晴れの日の対応（アンバー・若草系テーマ）
+       ========================================================================== */
+    .card-sun {
+      border-color: var(--color-sun-border);
+    }
+
+    .card-sun .section-header {
+      border-bottom-color: var(--color-sun-bg);
+    }
+
+    .card-sun .section-icon {
+      background-color: var(--color-sun);
+    }
+
+    .card-sun .section-title {
+      color: var(--color-sun);
+    }
+
+    .card-sun .info-list li::before {
+      background-color: var(--color-sun-accent);
+    }
+
+    /* 写真ギャラリー */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 1.35rem;
+    }
+
+    .photo-card {
+      background-color: var(--color-sun-bg);
+      border: 1px solid var(--color-sun-border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .photo-card.clickable {
+      cursor: zoom-in;
+    }
+
+    .photo-card.clickable:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .photo-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background-color: #ece8de;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .photo-card.clickable:hover .photo-frame img {
+      transform: scale(1.03);
+    }
+
+    .zoom-hint {
+      position: absolute;
+      right: 0.6rem;
+      bottom: 0.6rem;
+      background-color: rgba(20, 48, 39, 0.78);
+      color: #ffffff;
+      font-size: 0.75rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      pointer-events: none;
+    }
+
+    .photo-caption {
+      padding: 0.85rem 1rem;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--color-text);
+      line-height: 1.5;
+      border-top: 1px solid var(--color-sun-border);
+    }
+
+    /* 画像未配置時の丁寧なプレースホルダー */
+    .img-placeholder {
+      padding: 1.25rem;
+      text-align: center;
+      color: var(--color-text-muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      width: 100%;
+      height: 100%;
+      background-color: #f3f1eb;
+      border: 2px dashed #c8c2b4;
+    }
+
+    .img-placeholder-title {
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--color-primary);
+    }
+
+    .img-placeholder-desc {
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       ライトボックス（画像拡大モーダル）
+       ========================================================================== */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background-color: rgba(15, 25, 22, 0.88);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .modal-content {
+      position: relative;
+      max-width: 960px;
+      width: 100%;
+      background-color: #ffffff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .modal-img-wrap {
+      background-color: #111111;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 75vh;
+      overflow: hidden;
+    }
+
+    .modal-img-wrap img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      display: block;
+    }
+
+    .modal-footer {
+      padding: 0.9rem 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      background-color: #ffffff;
+    }
+
+    .modal-caption {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--color-text);
+      margin: 0;
+    }
+
+    .modal-close-btn {
+      background-color: var(--color-primary);
+      color: #ffffff;
+      border: none;
+      border-radius: var(--radius-sm);
+      padding: 0.5rem 1rem;
+      font-family: var(--font-sans);
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close-btn:hover {
+      background-color: var(--color-primary-dark);
+    }
+
+    /* ==========================================================================
+       フッター
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--color-primary-dark);
+      color: rgba(255, 255, 255, 0.9);
+      text-align: center;
+      padding: 2rem 1.25rem;
+      border-top: 3px solid #c5a869;
+    }
+
+    .footer-title {
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+      letter-spacing: 0.04em;
+    }
+
+    .back-to-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: #ffffff;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      padding: 0.5rem 1.2rem;
+      border-radius: 9999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: background-color 0.2s;
+    }
+
+    .back-to-top:hover {
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+
+    /* ==========================================================================
+       レスポンシブ対応（スマートフォン・タブレット）
+       ========================================================================== */
+    @media (max-width: 720px) {
+      .card {
+        padding: 1.35rem 1.2rem;
+      }
+
+      .step-flow {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+      }
+
+      .step-card:not(:last-child)::after {
+        content: "▼";
+        right: 50%;
+        top: auto;
+        bottom: -1.15rem;
+        transform: translateX(50%);
+      }
+
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .players-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+      }
+
+      .top-bar-note span {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       印刷用スタイル（配布資料として美しく収まる設定）
+       ========================================================================== */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      body {
+        background: #ffffff !important;
+        font-size: 10.5pt;
+        line-height: 1.55;
+      }
+
+      .top-bar,
+      .quick-nav-wrapper,
+      .zoom-hint,
+      .back-to-top,
+      .modal-overlay {
+        display: none !important;
+      }
+
+      .hero-header {
+        padding: 1.2rem 1rem 1rem !important;
+        border-bottom-width: 3px !important;
+      }
+
+      .hero-title {
+        font-size: 18pt !important;
+      }
+
+      .container {
+        max-width: 100% !important;
+        margin: 1rem 0 !important;
+        padding: 0 !important;
+      }
+
+      .card,
+      .players-banner,
+      .alert-box,
+      .step-flow,
+      .photo-card {
+        box-shadow: none !important;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .card {
+        padding: 1rem 1.25rem !important;
+        margin-bottom: 1rem !important;
+      }
+
+      .step-flow {
+        grid-template-columns: repeat(3, 1fr) !important;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+
+      .site-footer {
+        padding: 0.85rem !important;
+      }
+
+      .footer-title {
+        margin-bottom: 0 !important;
+        font-size: 9.5pt !important;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- トップユーティリティバー（印刷ボタン） -->
+  <div class="top-bar">
+    <div class="top-bar-note">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+        <polyline points="14 2 14 8 20 8"></polyline>
+        <line x1="16" y1="13" x2="8" y2="13"></line>
+        <line x1="16" y1="17" x2="8" y2="17"></line>
+      </svg>
+      <span>オフライン閲覧対応・大会案内</span>
+    </div>
+    <button type="button" class="btn-print" onclick="window.print()">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      印刷する
+    </button>
+  </div>
+
+  <!-- ヘッダー -->
+  <header class="hero-header">
+    <div class="hero-inner">
+      <div class="date-badge">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+        12月13日（日）開催
+      </div>
+      <h1 class="hero-title">私立中学生弓道大会 注意事項</h1>
+      <p class="hero-subtitle">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        会場：甲南中学弓道場
+      </p>
+    </div>
+  </header>
+
+  <!-- クイックナビゲーション -->
+  <nav class="quick-nav-wrapper" aria-label="ページ内ナビゲーション">
+    <div class="quick-nav">
+      <a href="#advisors">顧問の先生方へ</a>
+      <a href="#schedule">試合進行</a>
+      <a href="#rainy-day">雨の日</a>
+      <a href="#sunny-day">晴れの日</a>
+      <a href="#others">その他</a>
+    </div>
+  </nav>
+
+  <!-- メインコンテンツ -->
+  <main class="container">
+
+    <!-- 1. 顧問の先生方へ -->
+    <section id="advisors" class="card">
+      <div class="section-header">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </span>
+        <h2 class="section-title">顧問の先生方へ</h2>
+      </div>
+
+      <ul class="info-list">
+        <li>顧問の先生の昼食は、事前に連絡した通り各自で用意をしてください。</li>
+        <li>生徒の貴重品管理をお願いします。一時的に甲南で管理は可能です。</li>
+      </ul>
+
+      <!-- 重要強調：お車での来校連絡 -->
+      <div class="alert-box" role="alert">
+        <div class="alert-box-icon" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+            <line x1="12" y1="9" x2="12" y2="13"></line>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+          </svg>
+        </div>
+        <div>
+          <span class="alert-badge">重要・期限あり</span>
+          <p class="alert-text-xl">車で来られる先生は12月10日までにご連絡ください</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 選手の皆さんへ（導入メッセージ） -->
+    <div class="players-banner">
+      <div class="players-banner-icon" aria-hidden="true">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"></circle>
+          <circle cx="12" cy="12" r="6"></circle>
+          <circle cx="12" cy="12" r="2"></circle>
+        </svg>
+      </div>
+      <div>
+        <h2>選手の皆さんへ</h2>
+        <p>甲南の道場はとても狭い道場ですので、いくつか注意事項があります。</p>
+      </div>
+    </div>
+
+    <!-- 3. 試合進行について -->
+    <section id="schedule" class="card">
+      <div class="section-header">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </span>
+        <h2 class="section-title">試合進行について</h2>
+      </div>
+      <ul class="info-list">
+        <li><strong>入退場は省略します。いきなり本座で待機します。</strong></li>
+      </ul>
+    </section>
+
+    <!-- 4. 雨の日の対応について -->
+    <section id="rainy-day" class="card card-rain">
+      <div class="section-header">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M23 12a11.05 11.05 0 0 0-22 0zm-5 7a3 3 0 0 1-6 0v-7"></path>
+          </svg>
+        </span>
+        <h2 class="section-title">雨の日の対応について</h2>
+      </div>
+
+      <!-- ① 控え場所・巻き藁・ゴム弓 -->
+      <div class="numbered-item">
+        <span class="num-badge">1</span>
+        <div class="numbered-content">
+          <p>甲南の弓道場は、雨の日控え場所も屋根もなく、対策が難しい道場です。</p>
+          <div class="alert-box" role="alert">
+            <div class="alert-box-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+            </div>
+            <div>
+              <span class="alert-badge">雨天時必携</span>
+              <p class="alert-text-lg">雨の日は巻き藁できません。雨の日はゴム弓を持っておく方が無難です。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ② 弓と矢箱の置き場所 -->
+      <div class="numbered-item">
+        <span class="num-badge">2</span>
+        <div class="numbered-content">
+          <p>雨の日はテントをしても弓が濡れますので、<strong>弓は道場内の壁もしくは道場内の弓立</strong>に立てかけます。<strong>矢箱は近くの倉庫内</strong>に置きます。</p>
+        </div>
+      </div>
+
+      <!-- ③ 召集時の流れ（3ステップ図解風） -->
+      <div class="numbered-item">
+        <span class="num-badge">3</span>
+        <div class="numbered-content">
+          <p>召集の時、倉庫にある矢を取り、傘をさして矢を持って並び、道場内にある弓をとって本座に並びます。</p>
+
+          <div class="step-flow" aria-label="雨天時の召集の流れ">
+            <div class="step-card">
+              <span class="step-label">STEP 1</span>
+              <div class="step-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                  <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+              </div>
+              <p class="step-text">倉庫にある矢を取る</p>
+            </div>
+
+            <div class="step-card">
+              <span class="step-label">STEP 2</span>
+              <div class="step-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M23 12a11.05 11.05 0 0 0-22 0zm-5 7a3 3 0 0 1-6 0v-7"></path>
+                </svg>
+              </div>
+              <p class="step-text">傘をさして矢を持って並ぶ</p>
+            </div>
+
+            <div class="step-card">
+              <span class="step-label">STEP 3</span>
+              <div class="step-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="4"></circle>
+                </svg>
+              </div>
+              <p class="step-text">道場内の弓をとって本座に並ぶ</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 晴れの日の対応について -->
+    <section id="sunny-day" class="card card-sun">
+      <div class="section-header">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </span>
+        <h2 class="section-title">晴れの日の対応について</h2>
+      </div>
+
+      <ul class="info-list">
+        <li>外に置いている巻き藁で練習ができます。（6年前の写真参照）</li>
+        <li>矢箱や弓立は外に置いておきますが、弓立の数も限られてますので、壁に立てかけることになります。（写真参照）</li>
+      </ul>
+
+      <!-- 写真ギャラリー（クリックで拡大モーダル表示） -->
+      <div class="gallery-grid">
+        <figure class="photo-card clickable" data-caption="外の巻き藁での練習の様子（6年前の写真：1sotonimakiwara.jpg）" onclick="openLightbox(this)">
+          <div class="photo-frame">
+            <img
+              src="1sotonimakiwara.jpg"
+              alt="外の巻き藁での練習の様子"
+              onerror="handleImageError(this, '1sotonimakiwara.jpg')"
+            >
+            <span class="zoom-hint">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              拡大表示
+            </span>
+          </div>
+          <figcaption class="photo-caption">外の巻き藁での練習の様子（6年前の写真：1sotonimakiwara.jpg）</figcaption>
+        </figure>
+
+        <figure class="photo-card clickable" data-caption="壁に弓を立てかける様子（2syumihakabe.jpg）" onclick="openLightbox(this)">
+          <div class="photo-frame">
+            <img
+              src="2syumihakabe.jpg"
+              alt="壁に弓を立てかける様子"
+              onerror="handleImageError(this, '2syumihakabe.jpg')"
+            >
+            <span class="zoom-hint">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              拡大表示
+            </span>
+          </div>
+          <figcaption class="photo-caption">壁に弓を立てかける様子（2syumihakabe.jpg）</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 6. その他注意事項 -->
+    <section id="others" class="card">
+      <div class="section-header">
+        <span class="section-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="16" x2="12" y2="12"></line>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+          </svg>
+        </span>
+        <h2 class="section-title">その他注意事項</h2>
+      </div>
+
+      <div class="numbered-item">
+        <span class="num-badge">1</span>
+        <div class="numbered-content">
+          <p>甲南の弓道場は座るところがありません。</p>
+        </div>
+      </div>
+
+      <div class="numbered-item">
+        <span class="num-badge">2</span>
+        <div class="numbered-content">
+          <p>控え室は急坂の遠く離れた校舎にあります（特に雨の日は移動が大変です）。<br>
+          男子トイレは近くにありますが、<strong>女子トイレは急坂を登った校舎まで行かないとありません。</strong></p>
+        </div>
+      </div>
+
+      <div class="numbered-item">
+        <span class="num-badge">3</span>
+        <div class="numbered-content">
+          <p>昼食のゴミは持って帰ってください。</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="site-footer">
+    <p class="footer-title">12月13日（日）私立中学生弓道大会（甲南中学弓道場）</p>
+    <a href="#top" class="back-to-top">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="12" y1="19" x2="12" y2="5"></line>
+        <polyline points="5 12 12 5 19 12"></polyline>
+      </svg>
+      ページ上部へ戻る
+    </a>
+  </footer>
+
+  <!-- 画像拡大モーダル（ライトボックス） -->
+  <div id="lightboxModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" onclick="closeLightboxOnBackdrop(event)">
+    <div class="modal-content">
+      <div class="modal-img-wrap">
+        <img id="lightboxImage" src="" alt="">
+      </div>
+      <div class="modal-footer">
+        <p id="lightboxCaption" class="modal-caption"></p>
+        <button type="button" class="modal-close-btn" onclick="closeLightbox()">閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * 画像ファイルが同じフォルダに見つからない場合のフォールバック処理
+     * 丁寧な案内プレースホルダーに差し替え、拡大モーダルを無効化します。
+     */
+    function handleImageError(imgElement, fileName) {
+      try {
+        var frame = imgElement.parentElement;
+        var card = frame.closest('.photo-card');
+        if (card) {
+          card.classList.remove('clickable');
+          card.removeAttribute('onclick');
+        }
+        frame.innerHTML =
+          '<div class="img-placeholder">' +
+            '<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1e463a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+              '<rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>' +
+              '<circle cx="8.5" cy="8.5" r="1.5"></circle>' +
+              '<polyline points="21 15 16 10 5 21"></polyline>' +
+            '</svg>' +
+            '<div class="img-placeholder-title">画像が見つかりません</div>' +
+            '<div class="img-placeholder-desc">画像ファイル（<strong>' + fileName + '</strong>）を<br>このHTMLファイルと同じフォルダに保存してください。</div>' +
+          '</div>';
+      } catch (e) {
+        // 万一の例外時も安全に処理を継続
+      }
+    }
+
+    /**
+     * 写真カードをクリックした際にライトボックスを開く
+     */
+    function openLightbox(cardElement) {
+      try {
+        var img = cardElement.querySelector('img');
+        if (!img || !img.getAttribute('src')) return;
+
+        var modal = document.getElementById('lightboxModal');
+        var modalImg = document.getElementById('lightboxImage');
+        var modalCaption = document.getElementById('lightboxCaption');
+
+        modalImg.src = img.getAttribute('src');
+        modalImg.alt = img.getAttribute('alt') || '';
+        modalCaption.textContent = cardElement.getAttribute('data-caption') || '';
+
+        modal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      } catch (e) {
+        // エラー時は何もしない
+      }
+    }
+
+    /**
+     * ライトボックスを閉じる
+     */
+    function closeLightbox() {
+      var modal = document.getElementById('lightboxModal');
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    /**
+     * モーダルの背景クリックで閉じる
+     */
+    function closeLightboxOnBackdrop(event) {
+      if (event.target && event.target.id === 'lightboxModal') {
+        closeLightbox();
+      }
+    }
+
+    /**
+     * Escキーでモーダルを閉じる
+     */
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') {
+        var modal = document.getElementById('lightboxModal');
+        if (modal && modal.classList.contains('open')) {
+          closeLightbox();
+        }
+      }
+    });
+  </script>
+</body>
+</html>
